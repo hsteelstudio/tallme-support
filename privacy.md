@@ -4,7 +4,7 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 3 December 2026_
+_Last updated: 5 December 2026_
 
 TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Two things do leave the device: the request that fetches an ad, which goes to Google, and a purchase you make through Google Play or the App Store.
 
@@ -27,6 +27,8 @@ Only the three points you tap are turned into numbers. Deleting a check-in delet
 
 The app shows ads from Google AdMob: a banner on the main tabs and one full-screen ad after a finished session. Serving them means Google receives your device’s advertising ID, your IP address (which gives an approximate location), information about your device and app version, and whether an ad was seen or tapped. Google’s use of that data is governed by its own policy at https://policies.google.com/technologies/ads.
 
+Once you have bought the health module — or, on Android, made a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
+
 If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalised ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
 
 On Android you can also reset or delete the advertising ID, and turn off ad personalisation entirely, in the system settings under Privacy → Ads. On iPhone the app asks once whether it may use the advertising identifier; if you decline, or are under 16, it is never shared, and you can change the answer in Settings → Privacy & Security → Tracking.
@@ -37,7 +39,7 @@ Two kinds of payment can happen, and both go through the store you installed Tal
 
 The daily programme — sessions, tracking, lessons and reminders — does not ask for a payment. There is no subscription.
 
-The health module is a one-off purchase, and it unlocks that section only. It is not a subscription and it can be restored on any phone signed in to the Google account or Apple ID that bought it. A donation unlocks nothing — it is a thank-you and nothing else.
+The health module is a one-off purchase, and it unlocks that section only. It is not a subscription and it can be restored on any phone signed in to the Google account or Apple ID that bought it. Buying it also turns the ads off. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off.
 
 ## Permissions the app asks for
 
