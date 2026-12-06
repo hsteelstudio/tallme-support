@@ -4,7 +4,7 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 5 December 2026_
+_Last updated: 6 December 2026_
 
 TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Two things do leave the device: the request that fetches an ad, which goes to Google, and a purchase you make through Google Play or the App Store.
 
@@ -25,9 +25,9 @@ Only the three points you tap are turned into numbers. Deleting a check-in delet
 
 ## Advertising
 
-The app shows ads from Google AdMob: a banner on the main tabs and one full-screen ad after a finished session. Serving them means Google receives your device’s advertising ID, your IP address (which gives an approximate location), information about your device and app version, and whether an ad was seen or tapped. Google’s use of that data is governed by its own policy at https://policies.google.com/technologies/ads.
+The app shows ads from Google AdMob: a banner on the main tabs, a full-screen ad when you leave a session, and — on Android, only if you choose it — a video ad that opens the app for another day once the free weeks are over. Serving them means Google receives your device’s advertising ID, your IP address (which gives an approximate location), information about your device and app version, and whether an ad was seen or tapped. Google’s use of that data is governed by its own policy at https://policies.google.com/technologies/ads.
 
-Once you have bought the health module — or, on Android, made a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
+Once you have bought the health module — or, on Android, the app itself or a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
 
 If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalised ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
 
@@ -35,11 +35,11 @@ On Android you can also reset or delete the advertising ID, and turn off ad pers
 
 ## What you can pay for, and what it unlocks
 
-Two kinds of payment can happen, and both go through the store you installed TallMe from — Google Play or the App Store. The store handles the payment; the app never sees your card, address or any payment detail. All it learns is that a purchase completed.
+Three kinds of payment can happen, and all of them go through the store you installed TallMe from — Google Play or the App Store. The store handles the payment; the app never sees your card, address or any payment detail. All it learns is that a purchase completed.
 
-The daily programme — sessions, tracking, lessons and reminders — does not ask for a payment. There is no subscription.
+On Android, TallMe is free for two weeks and then a one-off purchase; without it, watching an ad opens the app for another day. On iPhone the daily programme does not ask for a payment. Nothing is a subscription, there is nothing to cancel, and a purchase can be restored on any phone signed in to the Google account or Apple ID that bought it.
 
-The health module is a one-off purchase, and it unlocks that section only. It is not a subscription and it can be restored on any phone signed in to the Google account or Apple ID that bought it. Buying it also turns the ads off. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off.
+The health module is a second one-off purchase, and it unlocks that section only, and it also turns the ads off. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off.
 
 ## Permissions the app asks for
 
