@@ -4,7 +4,7 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 7 December 2026_
+_Last updated: 8 December 2026_
 
 TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Two things do leave the device: the request that fetches an ad, which goes to Google, and a purchase you make through Google Play or the App Store.
 
@@ -30,6 +30,8 @@ The app shows ads from Google AdMob: banners on the main tabs and between items 
 Once you have bought the health module — or, on Android, the app itself or a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
 
 If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalised ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
+
+If you are in a US state with a consumer privacy law (such as California), Settings → Ad privacy choices also lets you opt out of the sale or sharing of your personal information for personalised ads.
 
 On Android you can also reset or delete the advertising ID, and turn off ad personalisation entirely, in the system settings under Privacy → Ads. On iPhone the app asks once whether it may use the advertising identifier; if you decline, or are under 16, it is never shared, and you can change the answer in Settings → Privacy & Security → Tracking.
 
