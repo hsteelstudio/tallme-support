@@ -4,9 +4,9 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 8 December 2026_
+_Last updated: 11 December 2026_
 
-TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Two things do leave the device: the request that fetches an ad, which goes to Google, and a purchase you make through Google Play or the App Store.
+TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Three things do leave the device: the request that fetches an ad, which goes to Google AdMob and through it to a few other ad networks; usage statistics sent to Google Analytics for Firebase, only where you allowed ads; and a purchase you make through Google Play or the App Store.
 
 ## What is stored on your phone
 
@@ -27,6 +27,8 @@ Only the three points you tap are turned into numbers. Deleting a check-in delet
 
 The app shows ads from Google AdMob: banners on the main tabs and between items in some lists, a full-screen ad when you leave a session, and — on Android, only if you choose it — a video ad that opens the app for another day once the free weeks are over. Serving them means Google receives your device’s advertising ID, your IP address (which gives an approximate location), information about your device and app version, and whether an ad was seen or tapped. Google’s use of that data is governed by its own policy at https://policies.google.com/technologies/ads.
 
+To fill more of those ad spaces, AdMob may pass the same request to other ad networks and show the ad of whichever pays most (mediation). Each of them receives the same kinds of data listed above and handles it under its own policy: AppLovin (https://www.applovin.com/privacy/), Meta Audience Network (https://www.facebook.com/privacy/policy/), Unity Ads (https://unity.com/legal/game-player-and-app-user-privacy-policy) and Liftoff Monetize, formerly Vungle (https://liftoff.io/privacy-policy/). Your consent answer and the age treatment below are passed on to them with every request.
+
 Once you have bought the health module — or, on Android, the app itself or a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
 
 If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalised ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
@@ -34,6 +36,12 @@ If you are in the European Economic Area, the United Kingdom or Switzerland, a c
 If you are in a US state with a consumer privacy law (such as California), Settings → Ad privacy choices also lets you opt out of the sale or sharing of your personal information for personalised ads.
 
 On Android you can also reset or delete the advertising ID, and turn off ad personalisation entirely, in the system settings under Privacy → Ads. On iPhone the app asks once whether it may use the advertising identifier; if you decline, or are under 16, it is never shared, and you can change the answer in Settings → Privacy & Security → Tracking.
+
+## Usage statistics
+
+The app uses Google Analytics for Firebase to count how it is used — app opens, screens viewed, how long a visit lasts, purchases and the ad revenue they bring — so we can see which countries and features work. Google receives an app-instance identifier, your device model and system version, and an approximate location from your IP address. None of your answers, logs or photos are sent. Google’s use of that data is described at https://policies.google.com/privacy.
+
+It is switched off until the ad consent above allows ads, and it stays off for anyone whose age is under 13 and on any phone where something has been paid for. Declining or withdrawing ad consent switches it off as well.
 
 ## What you can pay for, and what it unlocks
 
