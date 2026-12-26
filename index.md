@@ -21,6 +21,12 @@ Settings → Back up. On iPhone the file appears in the Files app under
 *On My iPhone → TallMe*; you can also copy the backup as text. On the new
 phone, Settings → Restore.
 
+**How do I cancel TallMe Plus?**
+On iPhone: Settings → your name → Subscriptions → TallMe Plus. On Android:
+Google Play → your picture → Payments & subscriptions → Subscriptions. Cancel
+before the 14 free days end and you pay nothing. Deleting the app does not
+cancel it. The lifetime plan is one payment and never renews.
+
 **I bought the health module. How do I get it back after reinstalling?**
 Open the module and tap **Already bought it? Restore**. It is restored for the
 Apple ID or Google account that bought it, at no extra charge.

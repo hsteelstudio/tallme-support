@@ -4,7 +4,7 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 16 December 2026_
+_Last updated: 26 December 2026_
 
 TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Three things do leave the device: the request that fetches an ad, which goes to Google AdMob and through it to a few other ad networks; usage statistics sent to Google Analytics for Firebase, only where you allowed ads; and a purchase you make through Google Play or the App Store.
 
@@ -29,13 +29,13 @@ The app shows ads from Google AdMob: banners on the main tabs and between items 
 
 To fill more of those ad spaces, AdMob may pass the same request to other ad networks and show the ad of whichever pays most (mediation). Each of them receives the same kinds of data listed above and handles it under its own policy: AppLovin (https://www.applovin.com/privacy/), Meta Audience Network (https://www.facebook.com/privacy/policy/), Unity Ads (https://unity.com/legal/game-player-and-app-user-privacy-policy) and Liftoff Monetize, formerly Vungle (https://liftoff.io/privacy-policy/). Your consent answer and the age treatment below are passed on to them with every request.
 
-Once you have bought the health module — or, on Android, the app itself or a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started.
+Once you have paid for TallMe Plus or the health module — or, on Android, made a donation of any size — no ads are requested or shown on that phone, and the ad SDK is not started. The free days of a yearly plan are not a payment: ads are shown until the first charge.
 
-If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalised ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
+If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form appears before personalized ads are requested. You can change that answer at any time from Settings → Ad privacy choices.
 
-If you are in a US state with a consumer privacy law (such as California), Settings → Ad privacy choices also lets you opt out of the sale or sharing of your personal information for personalised ads.
+If you are in a US state with a consumer privacy law (such as California), Settings → Ad privacy choices also lets you opt out of the sale or sharing of your personal information for personalized ads.
 
-On Android you can also reset or delete the advertising ID, and turn off ad personalisation entirely, in the system settings under Privacy → Ads. On iPhone the app asks once whether it may use the advertising identifier; if you decline, or are under 16, it is never shared, and you can change the answer in Settings → Privacy & Security → Tracking.
+On Android you can also reset or delete the advertising ID, and turn off ad personalization entirely, in the system settings under Privacy → Ads. On iPhone the app asks once whether it may use the advertising identifier; if you decline, or are under 16, it is never shared, and you can change the answer in Settings → Privacy & Security → Tracking.
 
 ## Usage statistics
 
@@ -45,11 +45,13 @@ It is switched off until the ad consent above allows ads, and it stays off for a
 
 ## What you can pay for, and what it unlocks
 
-Three kinds of payment can happen, and all of them go through the store you installed TallMe from — Google Play or the App Store. The store handles the payment; the app never sees your card, address or any payment detail. All it learns is that a purchase completed.
+Every payment goes through the store you installed TallMe from — Google Play or the App Store. The store handles it; the app never sees your card, address or any payment detail. All it learns is that a purchase completed and, for a subscription, whether it is still active.
 
-On Android, TallMe is free for two weeks and then a one-off purchase; without it, watching an ad opens the app for another day. On iPhone the daily programme does not ask for a payment. Nothing is a subscription, there is nothing to cancel, and a purchase can be restored on any phone signed in to the Google account or Apple ID that bought it.
+TallMe Plus is a yearly subscription, or a single payment that lasts for good. Once it is paid, either one turns the ads off and opens the health module, and on Android it keeps the app open after the first two weeks. Where free days come before the first yearly payment, the page that sells it says so. The subscription renews every year until you cancel it in your store account; deleting the app does not cancel it.
 
-The health module is a second one-off purchase, and it unlocks that section only, and it also turns the ads off. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off.
+On Android, TallMe is free for two weeks. After that, without TallMe Plus or another purchase, watching an ad opens the app for another day. On iPhone the daily program does not ask for a payment.
+
+The health module is no longer sold on its own; whoever bought it keeps it, without ads. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off. Purchases can be restored on any phone signed in to the Google account or Apple ID that bought them.
 
 ## Permissions the app asks for
 
@@ -63,7 +65,7 @@ Spoken cues during a session are produced by your phone’s own text-to-speech e
 
 ## Children and teenagers
 
-TallMe is not directed at children under 13. If the age you enter is under 16, the app tells Google to treat you as under the age of consent, which means the ads you see are not personalised.
+TallMe is not directed at children under 13. If the age you enter is under 16, the app tells Google to treat you as under the age of consent, which means the ads you see are not personalized.
 
 ## Backups you make yourself
 
