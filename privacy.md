@@ -47,7 +47,7 @@ It is switched off until the ad consent above allows ads, and it stays off for a
 
 Every payment goes through the store you installed TallMe from — Google Play or the App Store. The store handles it; the app never sees your card, address or any payment detail. All it learns is that a purchase completed and, for a subscription, whether it is still active.
 
-TallMe Plus is a yearly subscription, or a single payment that lasts for good. Once it is paid, either one turns the ads off and opens the health module, and on Android it keeps the app open after the first two weeks. Where free days come before the first yearly payment, the page that sells it says so. The subscription renews every year until you cancel it in your store account; deleting the app does not cancel it.
+TallMe Plus is a yearly or a monthly subscription, or a single payment that lasts for good. Once it is paid, each of them turns the ads off and opens the health module, and on Android it keeps the app open after the first two weeks. Where free days come before the first yearly payment, the page that sells it says so. A subscription renews every year or every month until you cancel it in your store account; deleting the app does not cancel it.
 
 On Android, TallMe is free for two weeks. After that, without TallMe Plus or another purchase, watching an ad opens the app for another day. On iPhone the daily program does not ask for a payment.
 
