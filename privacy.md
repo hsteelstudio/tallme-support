@@ -4,7 +4,7 @@ title: TallMe — Privacy policy
 
 # TallMe — Privacy Policy
 
-_Last updated: 26 December 2026_
+_Last updated: 31 December 2026_
 
 TallMe keeps what it knows about you on your phone. There is no account, no sign-in, and no server of ours for your data to sit on. Three things do leave the device: the request that fetches an ad, which goes to Google AdMob and through it to a few other ad networks; usage statistics sent to Google Analytics for Firebase, only where you allowed ads; and a purchase you make through Google Play or the App Store.
 
@@ -49,7 +49,7 @@ Every payment goes through the store you installed TallMe from — Google Play o
 
 TallMe Plus is a yearly or a monthly subscription, or a single payment that lasts for good. Once it is paid, each of them turns the ads off and opens the health module, and on Android it keeps the app open after the first two weeks. Where free days come before the first yearly payment, the page that sells it says so. A subscription renews every year or every month until you cancel it in your store account; deleting the app does not cancel it.
 
-On Android, TallMe is free for two weeks. After that, without TallMe Plus or another purchase, watching an ad opens the app for another day. On iPhone the daily program does not ask for a payment.
+On Android, TallMe is free for two weeks. After that, without TallMe Plus or another purchase, watching an ad opens the app for another day. On iPhone, from the age of 18, the app opens with a TallMe Plus plan; under 18 the daily program does not ask for a payment.
 
 The health module is no longer sold on its own; whoever bought it keeps it, without ads. A donation unlocks nothing else — it is a thank-you that, on Android, also turns the ads off. Purchases can be restored on any phone signed in to the Google account or Apple ID that bought them.
 
